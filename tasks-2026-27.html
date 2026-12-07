@@ -19,7 +19,18 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(-
 .sentence{border-radius:13px;padding:14px 16px;line-height:1.65;border-color:var(--line)}.sentence b{display:inline-grid;place-items:center;min-width:24px;height:24px;margin-right:5px;border-radius:7px;background:#c8f16918;color:var(--lime)}
 #egeSentences{margin:18px 0}footer{padding-top:18px;border-top:1px solid var(--line);line-height:1.7}
 @media(max-width:600px){.shell{padding:14px 13px 55px}.top{top:6px;padding:9px 10px;margin-bottom:23px}.brand{font-size:14px}.brandmark{width:32px;height:32px}.topactions{gap:5px}.topactions .link{padding:8px 10px;font-size:11px}.tabs{width:100%;display:grid;grid-template-columns:1fr 1fr}.tab{padding:10px 8px;font-size:12px}.stats{gap:8px}.stat{padding:14px}.stat strong{font-size:25px}.panel{padding:16px;border-radius:18px}.toolbar label{flex:1;min-width:130px}.toolbar input{width:100%!important}.question{margin:19px 0}.sentence{padding:12px;font-size:14px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}</style></head><body><main class="shell">
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}body[data-theme="light"]{background:radial-gradient(ellipse at 82% 0%,#dceacb 0,transparent 35%),var(--bg);color:var(--text)}
+body[data-theme="light"] .panel,body[data-theme="light"] .stat,body[data-theme="light"] .mode,body[data-theme="light"] .word,body[data-theme="light"] .tabs{background:var(--panel);box-shadow:0 12px 35px #24351b12}
+body[data-theme="light"] .hero>div:first-child{background:linear-gradient(135deg,#e5efd9,#f8fbf4);border-color:#d5e2c8}
+body[data-theme="light"] .hero>div:first-child:after{color:#648e2b0d}
+body[data-theme="light"] .choice,body[data-theme="light"] .field,body[data-theme="light"] .search,body[data-theme="light"] .examline,body[data-theme="light"] .sentence,body[data-theme="light"] input{background:var(--panel2);color:var(--text)}
+body[data-theme="light"] .feedback{background:#edf5e6;border-color:#c5d9b2;color:#25351f}
+body[data-theme="light"] .feedback.bad{background:#fff0ed;border-color:#e7c4bd}
+body[data-theme="light"] .word p,body[data-theme="light"] .examline{color:var(--muted)}
+body[data-theme="light"] .top,body[data-theme="light"] .nav{background:#ffffffd9}
+body[data-theme="light"] .nav button.active,body[data-theme="light"] .tab.active{background:var(--lime);color:#182014}
+body[data-theme="light"] .progress{background:#e2eadb}
+</style></head><body><main class="shell">
 <header class="top"><div class="brand"><span class="brandmark">П</span><span>Пароним.Lab <span class="muted">/ практика 2026–27</span><div class="muted" style="font-size:12px;font-weight:450">Новый комплект из 110 заданий</div></span></div><div class="topactions"><button class="link" id="themeToggle" type="button">☼ Тема</button><a class="link" href="index.html">← На главную</a></div></header>
 <div class="stats"><div class="stat"><strong>100</strong><div class="muted">заданий для дуэли</div></div><div class="stat"><strong>10</strong><div class="muted">вариантов ЕГЭ №5</div></div></div>
 <div class="tabs"><button class="tab active" id="duelTab">Дуэль · 100 заданий</button><button class="tab" id="egeTab">ЕГЭ · 10 вариантов</button></div>
